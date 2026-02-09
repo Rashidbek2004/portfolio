@@ -1,0 +1,275 @@
+.navbar {
+  width: 23%;
+  min-height: 80vh;
+  border: 2px solid rgba(128, 128, 128, 0.596);
+  border-right: 6px solid gray;
+  margin: 70px 20px;
+  transform: rotate(-2deg);
+  border: 1px solid rgba(128, 128, 128, 0.192);
+  border-radius: 10px;
+  transition: 0.4s ease-in-out;
+  transform: perspective(500px) rotateY(30deg);
+  background-color: white;
+  box-shadow: 1px 1px 20px rgba(0, 0, 255, 0.233);
+  background-image: url("https://csswolf.com/wp-content/uploads/2022/09/How-to-have-a-realistic-button-press-button-in-pure-CSS.gif");
+  background-position: center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position-y: 250px;
+}
+
+.navbar:hover {
+  background-image: none;
+}
+
+.navbar:hover {
+  transform: perspective(500px) rotateY(0deg);
+}
+
+.navbar .container .nav-logo-img {
+  width: 100%;
+}
+.navbar .container .nav-logo-img img {
+  width: 100%;
+}
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-direction: column;
+  list-style: none;
+  font-size: 25px;
+  font-style: oblique;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 100px;
+  transition: 0.4s ease-in-out;
+  transform: perspective(500px) rotateY(30deg);
+}
+ul:hover {
+  transform: perspective(500px) rotateY(0deg);
+}
+ul a {
+  text-decoration: none;
+  font-weight: bold;
+  color: gray;
+}
+ul a:hover {
+  color: blue;
+}
+
+ul a.active {
+  color: blue;
+}
+
+.home {
+  width: 60%;
+  position: absolute;
+  right: 400px;
+  top: 150px;
+  left: 400px;
+}
+.heroImg {
+  width: 70%;
+}
+
+.heroImg img {
+  width: 100%;
+  border-radius: 10px;
+  border-radius: 900px;
+  background-image: url("https://www.pyxofy.com/content/images/2025/03/pyxofy-2025-014-css-animation-isometric-cubes-with-move-and-glow-text-animation-preview.gif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.heroImg img:hover {
+  background: url("https://habrastorage.org/getpro/habr/post_images/e54/b9f/553/e54b9f55345a3bdfc78100971193cdc0.gif");
+  background-position: center;
+  background-size: 100%;
+}
+
+.all-head {
+  width: 100%;
+  height: 100vh;
+  top: 0px;
+  left: 0px;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.062);
+}
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: none;
+  padding: 60px;
+  background-color: white;
+  border-radius: 6px;
+}
+
+.heroInfo h1 {
+  width: 90%;
+  font-size: 45px;
+  margin-bottom: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: gray;
+}
+
+.heroInfo p {
+  width: 90%;
+  font-size: 20px;
+  transition: 0.4s ease-in-out;
+  color: gray;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-bottom: 30px;
+}
+
+.heroInfo #typingText {
+  color: gray;
+  font-weight: 900;
+}
+.heroInfo #typingText:hover {
+  color: blue;
+}
+.heroInfo h1 span {
+  color: blue;
+  font-size: 45px;
+  border-bottom: 2px solid blue;
+  cursor: pointer;
+}
+
+.heroInfo h1 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px; 
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(0, 0, 255, 0.815), rgba(0, 0, 255, 0.123));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.heroInfo h1 span:hover::after {
+  transform: scaleX(1);
+}
+.heroBtn {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  background-size: 100%;
+}
+.heroBtn button {
+  padding: 8px 40px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  font-size: 18px;
+  box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.377);
+  background-color: blue;
+  color: white;
+  transition: 0.3s ease-in-out;
+}
+.heroBtn button:hover {
+  color: black;
+  background-color: rgba(126, 252, 0, 0.438);
+  transform: translateY(4px);
+}
+.heroBtn button::after {
+  content: attr(data-text);
+  position: absolute;
+  bottom: 130%;
+  left: -60px;
+  transform: translateX(-50%) translateY(10px);
+
+  background: #111;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  white-space: nowrap;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.heroBtn button:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.modal {
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  left: 0px;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.486);
+  backdrop-filter: blur(5px);
+  color: white;
+  transform: translateX(100%);
+  animation: slideIn 0.4s ease-out forwards;
+}
+@keyframes slideIn {
+  from {
+    transform: translateZ(10%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.card {
+  width: 90%;
+  padding: 6px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.card .box {
+  width: 23%;
+  height: 170px;
+  border: none;
+  box-shadow: 2px 2px 30px white;
+  border-radius: 4px;
+  background-color: gray;
+  text-align: center;
+  margin-bottom: 10px;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.card .box:hover {
+  transform: perspective(600px) rotateX(6deg) rotateX(-6deg) scale(1.2);
+  box-shadow: 0 25px 60px rgba(43, 214, 214, 0.603);
+}
+.card .box h4 {
+  padding: 10px;
+}
+
+.card .box .modal-Img {
+  width: 100%;
+  height: 130px;
+}
+.card .box .modal-Img img {
+  width: 98%;
+}
+.modal-exit-btn button {
+  background-color: red;
+  position: fixed;
+  right: 0px;
+  padding: 18px 25px;
+  font-size: 30px;
+  border-bottom-left-radius: 160px;
+}
+
+.modal-exit-btn button:hover {
+  background-color: red;
+  color: white;
+}
